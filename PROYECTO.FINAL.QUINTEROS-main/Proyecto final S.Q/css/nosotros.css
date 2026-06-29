@@ -1,0 +1,77 @@
+
+:root {
+  
+    --color-texto: pink;
+    --color-fondo:rgba(172, 90, 43, 0.973);
+    --color-claro: rgb(161, 94, 73);
+    --color-primario: rgb(201, 125, 90);
+    --color-nav: rgb(143, 84, 61);
+    --color-naaav: rgb(190, 113, 77);
+}
+
+img {
+    height: 400px;
+    width: 800px;
+}
+
+.Indumentaria {
+ display: flex;
+  flex-direction:column ;
+  align-items: center;
+   gap: 16px; 
+  
+}
+
+body { 
+ 
+color: var(--color-texto); 
+background-color: var(--color-fondo); 
+font-size: 16px; 
+line-height: 1.6; 
+
+} 
+nav a { 
+    color: var(--color-nav); 
+    margin: 0 12px; 
+    font-weight: bold; 
+    padding: 4px 8px; 
+}
+nav a:hover { 
+    color: rgb(185, 119, 93); 
+    border-bottom: 2px solid rgb(145, 85, 61); 
+}
+
+
+
+ 
+header { 
+     
+    color: rgb(235, 170, 166); 
+    padding: 24px 32px; 
+    text-align: center; 
+} 
+   
+
+ 
+nav { 
+    background-color: var(--color-primario); 
+    color: white; 
+    padding: 24px 32px; 
+    text-align: center; 
+} 
+article { 
+     
+   border: 1px solid var(--color-naaav); 
+    border-radius: 8px; 
+    padding: 8px 14px; 
+    margin-bottom: 5px;
+}
+header{
+ display: flex;
+     flex-wrap: wrap;
+    background-color: var(--color-naaav); 
+    color: white; 
+    padding: 10px 32px; 
+    text-align: center;
+    gap: 16px;
+}

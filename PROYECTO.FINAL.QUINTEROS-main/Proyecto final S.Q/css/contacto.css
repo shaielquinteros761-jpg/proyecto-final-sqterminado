@@ -1,0 +1,48 @@
+:root {
+    --color-primario: rgb(196, 116, 79);
+    --color-texto: rgb(255, 255, 255);
+    --color-fondo: rgb(172, 90, 43, 0.973);
+    --color-nav: rgb(218, 150, 130);
+    --color-p: rgb(201, 125, 90);
+}
+
+
+
+
+form {
+    display: flex;
+    flex-direction: column; 
+    border-bottom: 5px solid rgb(141, 64, 33); 
+     flex-wrap: wrap;
+    background-color: var(--color-primario); 
+    color: rgb(255, 255, 255); 
+    padding: 40px 10px; 
+    gap: 10px;
+  
+
+}
+body { 
+ 
+color: var(--color-texto); 
+background-color: var(--color-fondo); 
+font-size: 16px; 
+line-height: 1.6; 
+
+
+}
+nav a { 
+    color: var(--color-nav); 
+    margin: 0 12px; 
+    font-weight: bold; 
+    padding: 4px 8px; 
+}
+nav a:hover { 
+    color: rgb(156, 70, 30); 
+    border-bottom: 2px solid rgb(145, 92, 61); 
+}
+nav { 
+    background-color: var(--color-p); 
+    color: white; 
+    padding: 24px 32px; 
+    text-align: center; 
+} 
